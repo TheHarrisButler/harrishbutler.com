@@ -14,20 +14,36 @@ export const BannerIntro = () => (
         {copyText.intro.one}
         <Link
           size={"1.55rem"}
-          href="https://auctane.com/"
-          label="Auctane"
+          href="https://www.cloudflare.com/"
+          label="Cloudflare"
           active
           target="_blank"
         />
         {copyText.intro.whereImWorking.part1}
         <Link
           size={"1.55rem"}
-          href="https://docs.shipstation.com/"
-          label="ShipStation API"
+          href="https://www.cloudflare.com/products/registrar/"
+          label="Registrar"
           active
           target="_blank"
         />
         {copyText.intro.whereImWorking.part2}
+        <Link
+          size={"1.55rem"}
+          href="https://www.shipstationglobal.com/"
+          label="ShipStation Global"
+          active
+          target="_blank"
+        />
+        {copyText.intro.whereImWorking.part3}
+        <Link
+          size={"1.55rem"}
+          href="https://www.stamps.com/"
+          label="Stamps.com"
+          active
+          target="_blank"
+        />
+        {copyText.intro.whereImWorking.part4}
       </div>
     </div>
   </section>

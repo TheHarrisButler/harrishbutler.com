@@ -2,15 +2,18 @@ export const copyText = {
   types: {
     softwareEngineer: "Software engineer",
     runner: "Runner",
+    reader: "Reader",
+    golfer: "Golfer",
     homeCook: "Home cook",
   },
   intro: {
     hello: "Hi, my name is Harris and I'm a",
-    one: `I have been building software for the internet for the past 4 years. I'm currently at `,
+    one: `I have been building software for the internet for the past 5 years. I'm currently at `,
     whereImWorking: {
-      part1: ` as a Senior Software Engineer on the `,
-      part2: ` team. My current focus is building JavaScript dependencies that power shipping and logistics 
-      for e-commerce platforms. I'm interested in almost everything. I played college golf at the University of Texas at Tyler`,
+      part1: ` as a Systems Engineer on the `,
+      part2: ` team focused on building and supporting the JavaScript infrastructure that powers the internet's address book. Previously at `,
+      part3: ` on the `,
+      part4: ` team. I'm based in Austin, born and raised in Denver. I write a lot of TypeScript. I'm interested in almost everything. I played college golf at the University of Texas at Tyler.`,
     },
   },
   aboutMe: {
