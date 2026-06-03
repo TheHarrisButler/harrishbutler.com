@@ -90,6 +90,12 @@ export const Typewriter = (props: TypewriterProps) => {
         setCurrentlyTyping("runner");
         break;
       case "runner":
+        setCurrentlyTyping("golfer");
+        break;
+      case "golfer":
+        setCurrentlyTyping("reader");
+        break;
+      case "reader":
         setCurrentlyTyping("homeCook");
         break;
       case "homeCook":
